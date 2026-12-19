@@ -25,6 +25,8 @@ ln -s "$PWD/automating-screenshots-skill/skills/automating-screenshots" ~/.claud
 
 ## Changes from the original
 
-- None yet — identical to the original. Improvements will be added here as they are made.
+- New file [`skills/automating-screenshots/references/game-engines-and-play-limits.md`](skills/automating-screenshots/references/game-engines-and-play-limits.md):
+  Play's ≤ 2:1 aspect rule vs tall phones (`wm size` fix), RGB-only output, capturing game engines that UI tests can't
+  drive (test launch extras, `input motionevent` holds, scoring frames), and captioned frames with Pillow.
 - References to `expo-toolkit` scripts (e.g. `npm run list-devices`) are kept as written by the
   original author; they work if you also install [expo-toolkit](https://github.com/rahulkeerthi/expo-toolkit).

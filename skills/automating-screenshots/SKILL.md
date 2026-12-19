@@ -5,6 +5,8 @@ description: Fastlane snapshot and screengrab for automated App Store and Play S
 
 # Fastlane Screenshot Automation Reference
 
+> **Games and Play limits:** for Unity/Godot/Unreal apps that Espresso/XCUITest can't drive, and for Play's ≤ 2:1 aspect rule on tall phones, read `references/game-engines-and-play-limits.md`.
+
 ## Plugin Tools
 
 Before setting up screenshot automation, check your environment:
